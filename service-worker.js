@@ -1,6 +1,10 @@
-const CACHE = 'storia-irene-v3';
+const CACHE = 'storia-irene-v4';
 
 const ASSETS = [
+  './augusto-severi.html',
+  './piano-storia.html',
+  './schemi/schema-augusto-severi.pdf',
+  './schemi/mappa-augusto-severi.pdf',
   './img/pax-domus.jpg',
   './img/pax-impero.jpg',
   './img/pax-insula.jpg',
